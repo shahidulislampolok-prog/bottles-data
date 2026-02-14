@@ -1,0 +1,62 @@
+[
+  {
+    "id": 101,
+    "title": "Wireless Mouse",
+    "category": "Electronics",
+    "brand": "TechPro",
+    "price": 15.99,
+    "rating": 4.3,
+    "stock": 120,
+    "image": "https://example.com/images/mouse.jpg"
+  },
+  {
+    "id": 102,
+    "title": "Mechanical Keyboard",
+    "category": "Electronics",
+    "brand": "KeyMaster",
+    "price": 49.5,
+    "rating": 4.6,
+    "stock": 60,
+    "image": "https://example.com/images/keyboard.jpg"
+  },
+  {
+    "id": 103,
+    "title": "Sports Water Bottle",
+    "category": "Fitness",
+    "brand": "FitLife",
+    "price": 9.99,
+    "rating": 4.1,
+    "stock": 200,
+    "image": "https://example.com/images/bottle.jpg"
+  },
+  {
+    "id": 104,
+    "title": "Running Shoes",
+    "category": "Fashion",
+    "brand": "RunFast",
+    "price": 79.0,
+    "rating": 4.7,
+    "stock": 35,
+    "image": "https://example.com/images/shoes.jpg"
+  },
+  {
+    "id": 105,
+    "title": "Backpack 25L",
+    "category": "Accessories",
+    "brand": "CarryOn",
+    "price": 29.99,
+    "rating": 4.2,
+    "stock": 90,
+    "image": "https://example.com/images/backpack.jpg"
+  },
+  {
+    "id": 106,
+    "title": "Bluetooth Headphones",
+    "category": "Electronics",
+    "brand": "SoundBeat",
+    "price": 59.99,
+    "rating": 4.5,
+    "stock": 48,
+    "image": "https://example.com/images/headphones.jpg"
+  }
+]
